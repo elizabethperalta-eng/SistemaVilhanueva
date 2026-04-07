@@ -18,16 +18,7 @@ public class JDlgMpvUsuarios extends javax.swing.JDialog {
         initComponents();
         setTitle("Cadastro de usuários");
         setLocationRelativeTo(null);
-       jTxtCodigo.setEnabled(false);
-       jTxtNome.setEnabled(false);
-       jTxtApelido.setEnabled(false);
-       jFmtCPF.setEnabled(false);
-       jFmtDataNascimento.setEnabled(false);
-       jCboNivel.setEnabled(false);
-       jPwfSenha.setEnabled(false);
-       jChbAtivo.setEnabled(false);
-       jBtnConfirmar.setEnabled(false);
-       jBtnCancelar.setEnabled(false);
+       
     }
     public void habilitar(){
        jTxtCodigo.setEnabled(true);
